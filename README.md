@@ -204,15 +204,9 @@ Run:
 python read_game_log.py
 ```
 
-### `fish_log_reader.lua` / `fish_log_reader_python.py` — Lua → file → Discord bridge
+### Removed: injection / hooking examples
 
-These are experimental helpers for setups where:
-- a Lua environment can observe game messages and write them to `fish_log.txt`
-- Python reads `fish_log.txt` and forwards matching lines to Discord
-
-Notes:
-- The Lua script contains example parsing logic and a file-writing fallback.
-- The Python script polls the log file and sends messages with a small cooldown.
+This repo previously contained Lua-based “injection/hooking” examples intended to read game logs from inside a client. Those files were **removed** because they can violate many games’ ToS and may increase ban risk.
 
 ## Troubleshooting
 
