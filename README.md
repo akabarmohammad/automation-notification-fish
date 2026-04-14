@@ -204,9 +204,9 @@ Run:
 python read_game_log.py
 ```
 
-### Removed: injection / hooking examples
+### Removed: advanced client-side examples
 
-This repo previously contained Lua-based “injection/hooking” examples intended to read game logs from inside a client. Those files were **removed** because they can violate many games’ ToS and may increase ban risk.
+This repo previously contained advanced client-side examples for reading game messages from within a client. Those files were removed to keep this project focused on safer, external workflows (screen capture / OCR / log files).
 
 ## Troubleshooting
 
