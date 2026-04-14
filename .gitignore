@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtualenv
+venv/
+.venv/
+
+# Local env / secrets
+.env
+.env.*
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Artifacts in this repo
+.screenshot*.png
+test_ocr*.png
+preview_*.png
+detection_region_preview.png
