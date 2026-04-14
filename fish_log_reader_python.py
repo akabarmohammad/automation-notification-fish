@@ -9,7 +9,7 @@ import time
 import os
 from datetime import datetime
 
-WEBHOOK_URL = "https://discordapp.com/api/webhooks/1467778589117120710/fBVFVRMKu1RuXboNazgApIuLQri3_v8YK22snDsXGfXcDWnjbBc9mNDLf97GKiUxRNsx"
+WEBHOOK_URL = ""  # Discord webhook URL (jangan di-commit)
 LOG_FILE = "fish_log.txt"
 COOLDOWN = 5  # Detik cooldown antar kirim
 

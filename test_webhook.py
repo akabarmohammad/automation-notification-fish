@@ -6,12 +6,15 @@ import pyautogui
 import time
 from io import BytesIO
 
-# Konfigurasi dari pixel_alert.py
-WEBHOOK_URL = "https://discordapp.com/api/webhooks/1467778589117120710/fBVFVRMKu1RuXboNazgApIuLQri3_v8YK22snDsXGfXcDWnjbBc9mNDLf97GKiUxRNsx"
-PIXEL_X = 800
-PIXEL_Y = 450
-TARGET_COLOR = (255, 165, 0)
-TOLERANCE = 30
+# Konfigurasi dari pixel_alert.py (lebih aman, tidak hardcode webhook)
+try:
+    import sys
+    sys.path.insert(0, '.')
+    from pixel_alert import WEBHOOK_URL, PIXEL_X, PIXEL_Y, TARGET_COLOR, TOLERANCE
+except Exception as e:
+    print(f"✗ Error: Tidak bisa import konfigurasi dari pixel_alert.py: {e}")
+    print("  Pastikan kamu sudah isi WEBHOOK_URL di pixel_alert.py (lokal) dan jalankan dari folder repo.")
+    raise
 
 print("=" * 50)
 print("TEST WEBHOOK DISCORD & PIXEL DETECTION")

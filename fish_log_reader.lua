@@ -2,7 +2,7 @@
 -- Untuk game yang support Lua scripting (seperti beberapa game dengan mod support)
 
 -- Konfigurasi
-local WEBHOOK_URL = "https://discordapp.com/api/webhooks/1467778589117120710/fBVFVRMKu1RuXboNazgApIuLQri3_v8YK22snDsXGfXcDWnjbBc9mNDLf97GKiUxRNsx"
+local WEBHOOK_URL = "" -- Discord webhook URL (jangan commit)
 local LOG_FILE = "fish_log.txt"  -- File untuk menyimpan log (opsional, untuk dibaca Python)
 local COOLDOWN = 5  -- Detik cooldown antar kirim (hindari spam)
 
